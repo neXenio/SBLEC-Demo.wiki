@@ -1,6 +1,3 @@
-About SBLEC
-=============
-
 The demo app uses the **S**ecure **B**luetooth **L**ow **E**nergy **C**ommunication library for Android projects. It can be used to exchange data between different Bluetooth enabled devices without requiring a connection.
 
 ## Demo
