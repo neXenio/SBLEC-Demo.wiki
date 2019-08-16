@@ -22,7 +22,7 @@ You can also use [BLE Advertising Frames](https://www.bluetooth.com/blog/bluetoo
 
 ***
 
-In addition to these specific drawbacks, both approaches are also quite [unreliable](https://news.ycombinator.com/item?id=14752719) and [not secure](https://www.digikey.com/eewiki/display/Wireless/A+Basic+Introduction+to+BLE+Security).
+In addition to these specific drawbacks, both approaches are also quite [unreliable](https://news.ycombinator.com/item?id=14752719) and [not secure](https://knobattack.com/).
 
 ## How SBLEC Works
 
